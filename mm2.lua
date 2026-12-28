@@ -4,7 +4,7 @@
 
 -- Вход CHILE PROJECT. В локальном файле хранится только отметка об успешном входе.
 do
-    local ACCESS_KEY = "CHILE-MM2-2027"
+    local ACCESS_KEY = "CHILE-MM2-2027-1"
     local SAVE_PATH = "CHILE_PROJECT_MM2_access.txt"
     local STAMP = "CHILE_PROJECT/MM2/2027/v1"
     local SESSION = "ChileProjectMM2Access2027"
